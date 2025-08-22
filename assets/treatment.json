@@ -1,0 +1,26 @@
+[
+  {
+    "id": "massage",
+    "name": "Massage",
+    "icon": "https://img.icons8.com/color/48/000000/massage.png",
+    "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+  },
+  {
+    "id": "physiotherapy",
+    "name": "Physiotherapy",
+    "icon": "https://img.icons8.com/color/48/000000/physical-therapy.png",
+    "videoUrl": "https://www.w3schools.com/html/movie.mp4"
+  },
+  {
+    "id": "acupuncture",
+    "name": "Acupuncture",
+    "icon": "https://img.icons8.com/color/48/000000/acupuncture.png",
+    "videoUrl": "https://yourserver.com/videos/acupuncture.mp4"
+  },
+  {
+    "id": "chiropractic",
+    "name": "Chiropractic",
+    "icon": "https://img.icons8.com/color/48/000000/back-pain.png",
+    "videoUrl": "https://yourserver.com/videos/chiropractic.mp4"
+  }
+]

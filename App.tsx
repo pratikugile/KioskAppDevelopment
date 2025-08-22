@@ -1,9 +1,20 @@
-import { StyleSheet, Text, View } from 'react-native';
+import { registerRootComponent } from 'expo';
+import React, { useState } from 'react';
+import { StyleSheet, Text, View, Button } from 'react-native';
 
-export default function App() {
+function App() {
+
   return (
     <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
+      <Text style={styles.title}>Welcome to Dental Hospital</Text>
+      <Text style={styles.instructions}>
+        Your journey to a healthier smile starts here.
+      </Text>
+      <Button
+        title="Go to Index Page Content"
+        onPress={() => ''}
+        color="#841584"
+      />
     </View>
   );
 }
@@ -11,8 +22,22 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#fff',
+    backgroundColor: 'white',
     alignItems: 'center',
     justifyContent: 'center',
+    padding: 20,
   },
+  title: {
+    fontSize: 24,
+    fontWeight: 'bold',
+    marginBottom: 10,
+  },
+  instructions: {
+    textAlign: 'center',
+    marginBottom: 20,
+    color: '#333',
+  }
 });
+
+export default App; // Keep for Metro
+registerRootComponent(App); // Register the App component
